@@ -1,0 +1,11 @@
+version = 1
+
+# Blanket annotation: every file in this module is original inno³ work,
+# licensed GPL-3.0-or-later (derivative work of Dolibarr ERP/CRM).
+# Precedence "aggregate" means per-file SPDX headers, where present, are kept
+# and combined with this fallback; files without a header inherit it.
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 inno³ <hello@inno3.fr>"
+SPDX-License-Identifier = "GPL-3.0-or-later"

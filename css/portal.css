@@ -1,0 +1,280 @@
+/**
+ * SupportCredits — Portal public CSS
+ *
+ * Style professionnel responsive pour le portail client sans dépendance framework.
+ *
+ * @package SupportCredits
+ * @version 1.17.0
+ */
+
+/* ── Reset & Base ──────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: #f4f5f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ── Container ─────────────────────────────────────────────────────── */
+.sc-container { max-width: 960px; margin: 30px auto; padding: 0 16px; }
+
+/* ── Card ──────────────────────────────────────────────────────────── */
+.sc-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+/* ── Header ────────────────────────────────────────────────────────── */
+.sc-header {
+    background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+    color: #fff;
+    padding: 28px 28px 20px;
+}
+.sc-header h1 { font-size: 22px; font-weight: 600; margin-bottom: 4px; }
+.sc-header .sc-subtitle { font-size: 14px; opacity: 0.9; }
+.sc-header .sc-company { font-size: 18px; font-weight: 500; margin-top: 8px; opacity: 0.95; }
+
+/* ── KPI cards ─────────────────────────────────────────────────────── */
+.sc-kpis {
+    display: flex;
+    gap: 16px;
+    margin: -30px 20px 20px;
+    position: relative;
+    z-index: 1;
+}
+.sc-kpi {
+    flex: 1;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 18px 16px;
+    text-align: center;
+}
+.sc-kpi-value { font-size: 2.2em; font-weight: 700; line-height: 1.2; }
+.sc-kpi-label {
+    font-size: 12px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 4px;
+}
+.sc-kpi-green .sc-kpi-value { color: #27ae60; }
+.sc-kpi-blue .sc-kpi-value { color: #3498db; }
+.sc-kpi-orange .sc-kpi-value { color: #e67e22; }
+
+/* ── Body / Sections ───────────────────────────────────────────────── */
+.sc-body { padding: 0 24px 24px; }
+.sc-section-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #555;
+    margin: 20px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #f0f0f3;
+}
+
+/* ── Table ──────────────────────────────────────────────────────────── */
+.sc-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.sc-table th {
+    text-align: left;
+    padding: 10px 12px;
+    background: #f7f8fa;
+    border-bottom: 2px solid #e8e8ec;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    color: #666;
+}
+.sc-table td { padding: 10px 12px; border-bottom: 1px solid #f0f0f3; }
+.sc-table tr:last-child td { border-bottom: none; }
+.sc-table .sc-inactive { opacity: 0.5; }
+
+/* ── Progress bar ──────────────────────────────────────────────────── */
+.sc-progress-wrap {
+    background: #eee;
+    border-radius: 4px;
+    height: 8px;
+    overflow: hidden;
+}
+.sc-progress-bar {
+    height: 8px;
+    border-radius: 4px;
+    transition: width 0.3s;
+}
+.sc-progress-text { font-size: 11px; color: #888; margin-top: 2px; }
+
+/* ── Status badges ─────────────────────────────────────────────────── */
+.sc-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+}
+.sc-badge-active { background: #d4edda; color: #155724; }
+.sc-badge-exhausted { background: #f8d7da; color: #721c24; }
+.sc-badge-expired { background: #fff3cd; color: #856404; }
+
+/* ── Collapsible detail ────────────────────────────────────────────── */
+.sc-detail-toggle {
+    cursor: pointer;
+    user-select: none;
+    color: #3498db;
+    font-size: 12px;
+}
+.sc-detail-toggle:hover { text-decoration: underline; }
+.sc-detail-content {
+    display: none;
+    padding: 10px 12px 6px 24px;
+    background: #fafafa;
+}
+.sc-detail-content.sc-open { display: block; }
+.sc-detail-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.sc-detail-table th {
+    text-align: left;
+    padding: 6px 8px;
+    background: #f0f0f3;
+    font-weight: 600;
+    font-size: 11px;
+    color: #666;
+}
+.sc-detail-table td { padding: 6px 8px; border-bottom: 1px solid #f0f0f3; }
+.sc-detail-table tr:last-child td { border-bottom: none; }
+
+/* ── Error page ────────────────────────────────────────────────────── */
+.sc-error { text-align: center; padding: 60px 20px; }
+.sc-error h1 { font-size: 20px; color: #c0392b; margin-bottom: 10px; }
+.sc-error p { color: #666; font-size: 15px; }
+
+/* ── Footer ────────────────────────────────────────────────────────── */
+.sc-footer {
+    text-align: center;
+    padding: 16px;
+    font-size: 12px;
+    color: #999;
+}
+
+/* ── Project cards section ─────────────────────────────────────────── */
+.sc-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+}
+.sc-project-card {
+    background: #f7f8fa;
+    border: 1px solid #e8e8ec;
+    border-radius: 6px;
+    padding: 14px 16px;
+}
+.sc-project-card h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 6px;
+}
+.sc-project-card .sc-project-ref {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 4px;
+}
+.sc-project-card .sc-project-status {
+    font-size: 12px;
+    color: #666;
+}
+
+/* ── Meeting notes section ─────────────────────────────────────────── */
+.sc-meetingnotes-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 12px;
+}
+.sc-meetingnotes-list li {
+    padding: 10px 14px;
+    border-bottom: 1px solid #f0f0f3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.sc-meetingnotes-list li:last-child { border-bottom: none; }
+.sc-mn-title { font-size: 14px; font-weight: 500; color: #333; }
+.sc-mn-date { font-size: 12px; color: #888; }
+.sc-mn-ref { font-size: 12px; color: #3498db; }
+
+/* ── Info message ──────────────────────────────────────────────────── */
+.sc-info-msg {
+    color: #888;
+    font-style: italic;
+    padding: 16px 0;
+    font-size: 13px;
+}
+
+/* ── Links ─────────────────────────────────────────────────────────── */
+.sc-link {
+    color: #3498db;
+    text-decoration: none;
+    font-size: 13px;
+}
+.sc-link:hover { text-decoration: underline; }
+
+/* ── Consumption summary table ─────────────────────────────────────── */
+.sc-consumption-summary {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-top: 12px;
+}
+.sc-consumption-summary th {
+    text-align: left;
+    padding: 8px 10px;
+    background: #f7f8fa;
+    border-bottom: 2px solid #e8e8ec;
+    font-weight: 600;
+    font-size: 11px;
+    text-transform: uppercase;
+    color: #666;
+}
+.sc-consumption-summary td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #f0f0f3;
+}
+.sc-consumption-summary tr:last-child td { border-bottom: none; }
+
+/* ── Responsive ────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+    .sc-container { margin: 10px auto; padding: 0 8px; }
+    .sc-kpis { flex-direction: column; gap: 10px; margin: -20px 12px 16px; }
+    .sc-kpi { padding: 14px 12px; }
+    .sc-kpi-value { font-size: 1.8em; }
+    .sc-header { padding: 20px 16px 16px; }
+    .sc-header h1 { font-size: 18px; }
+    .sc-body { padding: 0 12px 16px; }
+    .sc-table { font-size: 13px; }
+    .sc-table th, .sc-table td { padding: 8px 6px; }
+    .sc-projects-grid { grid-template-columns: 1fr; }
+
+    /* Mobile: responsive table */
+    .sc-table-responsive { display: block; }
+    .sc-table-responsive thead { display: none; }
+    .sc-table-responsive tbody { display: block; }
+    .sc-table-responsive tr { display: block; padding: 12px 0; border-bottom: 1px solid #e8e8ec; }
+    .sc-table-responsive td { display: block; padding: 3px 0; border: none; }
+    .sc-table-responsive td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        font-size: 11px;
+        color: #888;
+        text-transform: uppercase;
+        display: block;
+    }
+}
+
+@media (max-width: 400px) {
+    .sc-header h1 { font-size: 15px; }
+    .sc-card { border-radius: 4px; }
+}

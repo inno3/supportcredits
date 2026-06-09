@@ -1,0 +1,196 @@
+# Module SupportCredits - English language file
+
+ModuleSupportCreditsName=SupportCredits
+ModuleSupportCreditsDesc=Prepaid support ticket book management with automatic deduction, alerts and Kanboard integration
+
+SupportCredits=Support Credits
+Carnets=Books
+Carnet=Book
+CarnetDeTickets=Ticket book
+CarnetsDeSupport=Support books
+NouveauCarnet=New book
+CreerCarnet=Create a book
+
+TicketsTotal=Total tickets
+TicketsUsed=Tickets used
+TicketsRemaining=Tickets remaining
+DateStart=Start date
+DateEnd=Expiration date
+DateExpiry=Expiry date
+ValidityMonths=Validity period (months)
+
+StatusDraft=Draft
+StatusActive=Active
+StatusExhausted=Exhausted
+StatusExpired=Expired
+StatusCancelled=Cancelled
+
+ComplexitySimple=Simple (1 ticket)
+ComplexityMedium=Medium (3 tickets)
+ComplexityComplex=Complex (5 tickets)
+
+QualifyTicket=Qualify ticket
+QualificationDone=Ticket qualified
+ClientValidationRequired=Client validation required
+ClientValidated=Validated by client
+PendingValidation=Pending validation
+
+AlertLowTickets=Low remaining tickets
+AlertExpiryUpcoming=Expiration upcoming
+AlertsActive=Active alerts
+
+ConfigDefaultTickets=Tickets per book (default)
+ConfigValidityMonths=Validity period (months)
+ConfigAlertThreshold=Ticket alert threshold (%)
+ConfigAlertExpiryDays=Expiry alert (days)
+ConfigProductRef=Support product reference
+ConfigKanboardEnabled=Kanboard integration
+
+SupportCreditsStatusExpired=Expired
+SupportCreditsReactivate=Reactivate
+SupportCreditsReactivateConfirm=Reactivate this carnet? It will become active again.
+SupportCreditsNoAlerts=No active alerts — all carnets are healthy.
+SupportCreditsAlertsExplain=Alerts are triggered automatically by the daily cron: carnets expiring soon (30 days), low balance (< configured threshold), and recently exhausted carnets.
+SupportCreditsArea=Support Books
+SupportCreditsNewCarnet=New book
+
+# Public client portal
+SCPublicPortalTitle=Client Support Portal
+SCPublicSubtitle=Track your prepaid support ticket books
+SCPublicActiveCarnets=Active books
+SCPublicNextExpiry=Next expiry
+SCPublicCarnetsTitle=Your support books
+SCPublicNoCarnets=No support books found.
+SCPublicPeriod=Period
+SCPublicTotalRemaining=Total / Remaining
+SCPublicProgress=Progress
+SCPublicUsed=used
+SCPublicShowDetail=Show detail
+SCPublicHideDetail=Hide
+SCPublicTicket=Ticket
+SCPublicCost=Cost
+SCPublicTicketDeleted=Ticket deleted
+SCPublicNoConsumptions=No recent consumptions.
+SCPublicFooter=Support portal inno³
+SCPublicOrderTitle=Need more tickets?
+SCPublicOrderDesc=Order a new support ticket book.
+SCPublicOrderButton=Order a book
+SCPublicAlertEmpty=You have no support tickets left. Order a new book to keep getting support.
+SCPublicAlertLow=Your support ticket balance is running low.
+SCPublicAlertExpiry=Your active book expires in %s day(s).
+SCPublicViewTicket=View ticket on the support portal
+SCPublicProjects=Active projects
+SCPublicOpenActions=Open actions
+SCPublicReports=Meeting reports
+
+# Client carnet order (order_carnet.php)
+SCOrderPageTitle=Order a support book
+SCOrderConfirmTitle=Order a new book
+SCOrderConfirmIntro=You are about to order a new support ticket book for %s, on the usual terms below.
+SCOrderEstimatedAmount=Estimated amount
+SCOrderConfirmQuestion=Are you sure you want to order a new book on the usual terms?
+SCOrderConfirmButton=Yes, order this book
+SCOrderClientNote=Book ordered by the client through the support portal.
+SCOrderDoneTitle=Request recorded
+SCOrderDoneBody=Thank you! Your order has been recorded. Our team will confirm it and get back to you shortly.
+SCOrderBackToPortal=Back to portal
+SCOrderDuplicateTitle=Order already in progress
+SCOrderDuplicateBody=A book order was already recorded recently for your account. Our team is processing it; no need to order again.
+SCOrderErrorTitle=An error occurred
+SCOrderErrorBody=Your order could not be recorded. Please try again or contact us:
+SCPublicAccessDenied=Access denied
+SCPublicAccessDeniedDesc=This link is invalid or has expired. Please contact your representative for a new link.
+SCPublicPortalDisabled=Portal unavailable
+SCPublicPortalDisabledDesc=The client portal is not currently enabled.
+SCPublicRateLimited=Too many requests
+SCPublicRateLimitedDesc=Please wait a moment before trying again.
+SCPublicCopyLink=Client link
+SCPublicCopyLinkTooltip=Copy client portal link to clipboard
+SCPublicLinkCopied=Copied!
+SCPublicCopyManual=Copy this link:
+
+# Proactive alerts (S2-3)
+SCAlertEnabled = Enable proactive alerts
+SCAlertEnabledHelp = Send email to commercial when a carnet reaches low threshold or expires soon
+SCAlertInterval = Alert interval (days)
+SCAlertIntervalHelp = Minimum days between alerts for the same client
+SCAlertSubject = [%s] Support carnet alert: %s
+SCAlertGreeting = Hello %s,
+SCAlertIntro = One or more support carnets for client %s need your attention:
+SCAlertRemaining = Credits remaining
+SCAlertExpiry = Expiry date
+SCAlertLowBody = Low credits (threshold reached)
+SCAlertExpiryBody = Expiring soon
+
+# Cron recap alerts (v1.12)
+SCCronCheckAlerts=Check support book alerts
+SCAlertEmail=Alert email
+SCAlertEmailHelp=Recipient email for automatic alerts (empty = Dolibarr default email)
+SCAlertThreshold=Alert threshold (%)
+SCAlertThresholdHelp=Percentage of remaining credits below which an alert is sent
+SCAlertDays=Days before expiration
+SCAlertDaysHelp=Number of days before expiration to send an alert
+SCCronAlertSubject=[inno³] Support book alerts
+SCAlertLowCredits=Low credits
+SCAlertExpiring=Expiring soon
+SCAlertNone=No alerts to report
+SCAlertSent=Alerts sent: %s book(s) in alert
+SCAlertClient=Client
+SCAlertRef=Reference
+SCCronAlertRemaining=Credits remaining
+SCAlertExpDate=Expiration date
+SCAlertType=Alert type
+
+# Client report (S1.11)
+SCClientReport = Client report
+SCClientReportTitle = Client support report
+SCTotalPurchased = Total purchased
+SCTotalConsumed = Total consumed
+SCTotalRemaining = Total remaining
+SCAvgResolution = Average resolution time
+SCConsumptionHistory = Consumption history
+SCNoConsumption = No consumption recorded
+SCReportDate = Report date
+SCReportGenerated = Report generated on
+SCGeneratePdf = Generate PDF
+SCSelectClient = Select a client
+SCSelectClientPlaceholder = Choose a client...
+SCShowReport = Show report
+SCPdfSummary = Summary
+SCPdfActiveRemaining = Active remaining
+SCPdfGlobalUsage = Global usage rate
+SCPdfCarnetsTitle = Support books
+SCPdfPctUsed = % used
+SCPdfConsumptionChart = Monthly consumption (last 12 months)
+SCPdf12Months = last 12 months
+SCPdfQualifiedBy = Qualified by
+SCPdfTotal = Total
+SCPdfFooterSummary = Overall summary
+
+# Renewal and invoicing (v1.13)
+SCCarnetExhausted=This book is exhausted. Would you like to create an invoice or renew the book?
+SCCreateInvoice=Create an invoice
+SCRenewCarnet=Renew the book
+SCRenewFrom=Renewed from %s
+SCLinkedInvoice=Linked invoice
+SCNoLinkedInvoice=No linked invoice
+SCRenewSuccess=Book renewed successfully
+SCRenewError=Error during renewal
+
+# Automatic invoicing (v1.15)
+SCInvoiceFromCarnet=Invoice created from book %s
+SCInvoiceLineDesc=Support book - %s tickets
+SCInvoiceCreatedSuccess=Draft invoice created successfully
+SCInvoiceConfigTitle=Book invoicing
+SCInvoiceProductId=Product/service for invoicing
+SCInvoiceProductIdHelp=ID of the Dolibarr product or service to use in the invoice line (0 = free line)
+SCInvoiceProductIdNote=0 = free line without associated product
+SCTicketPrice=Unit price per ticket
+SCTicketPriceHelp=Price excl. tax per ticket used in the invoice line
+SCTicketPriceNote=Default: 0
+
+# Admin (v1.19)
+SupportCreditsSetup=SupportCredits Setup
+SupportCreditsDashboard=Dashboard
+SCConfirmAutofix=Automatically fix this issue?
+SCAutofix=Fix

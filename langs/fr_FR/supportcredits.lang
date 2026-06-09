@@ -1,0 +1,196 @@
+# Module SupportCredits - Fichier de langue français
+
+ModuleSupportCreditsName=SupportCredits
+ModuleSupportCreditsDesc=Gestion des carnets de tickets de support avec décompte automatique, alertes et intégration Kanboard
+
+SupportCredits=Support Crédits
+Carnets=Carnets
+Carnet=Carnet
+CarnetDeTickets=Carnet de tickets
+CarnetsDeSupport=Carnets de support
+NouveauCarnet=Nouveau carnet
+CreerCarnet=Créer un carnet
+
+TicketsTotal=Tickets total
+TicketsUsed=Tickets consommés
+TicketsRemaining=Tickets restants
+DateStart=Date de début
+DateEnd=Date d'expiration
+DateExpiry=Date de péremption
+ValidityMonths=Durée de validité (mois)
+
+StatusDraft=Brouillon
+StatusActive=Actif
+StatusExhausted=Épuisé
+StatusExpired=Périmé
+StatusCancelled=Annulé
+
+ComplexitySimple=Simple (1 ticket)
+ComplexityMedium=Moyen (3 tickets)
+ComplexityComplex=Complexe (5 tickets)
+
+QualifyTicket=Qualifier le ticket
+QualificationDone=Ticket qualifié
+ClientValidationRequired=Validation client requise
+ClientValidated=Validé par le client
+PendingValidation=En attente de validation
+
+AlertLowTickets=Peu de tickets restants
+AlertExpiryUpcoming=Expiration prochaine
+AlertsActive=Alertes actives
+
+ConfigDefaultTickets=Tickets par carnet (défaut)
+ConfigValidityMonths=Durée de validité (mois)
+ConfigAlertThreshold=Seuil d'alerte tickets (%)
+ConfigAlertExpiryDays=Alerte expiration (jours)
+ConfigProductRef=Référence produit support
+ConfigKanboardEnabled=Intégration Kanboard
+
+SupportCreditsStatusExpired=Périmé
+SupportCreditsReactivate=Réactiver
+SupportCreditsReactivateConfirm=Réactiver ce carnet ? Il redeviendra actif.
+SupportCreditsNoAlerts=Aucune alerte active — tous les carnets sont en bonne santé.
+SupportCreditsAlertsExplain=Les alertes sont déclenchées automatiquement par le cron quotidien : carnets arrivant à expiration (30j), solde bas (< seuil configuré), et carnets récemment épuisés.
+SupportCreditsArea=Carnets de support
+SupportCreditsNewCarnet=Nouveau carnet
+
+# Portail public client
+SCPublicPortalTitle=Portail support client
+SCPublicSubtitle=Suivi de vos carnets de tickets de support
+SCPublicActiveCarnets=Carnets actifs
+SCPublicNextExpiry=Prochaine expiration
+SCPublicCarnetsTitle=Vos carnets de support
+SCPublicNoCarnets=Aucun carnet de support pour le moment.
+SCPublicPeriod=Période
+SCPublicTotalRemaining=Total / Restants
+SCPublicProgress=Progression
+SCPublicUsed=utilisé
+SCPublicShowDetail=Voir détail
+SCPublicHideDetail=Masquer
+SCPublicTicket=Ticket
+SCPublicCost=Coût
+SCPublicTicketDeleted=Ticket supprimé
+SCPublicNoConsumptions=Aucune consommation récente.
+SCPublicFooter=Portail support inno³
+SCPublicOrderTitle=Besoin de tickets supplémentaires ?
+SCPublicOrderDesc=Commandez un nouveau carnet de tickets de support.
+SCPublicOrderButton=Commander un carnet
+SCPublicAlertEmpty=Vous n'avez plus de tickets de support disponibles. Commandez un nouveau carnet pour continuer à être accompagné.
+SCPublicAlertLow=Votre solde de tickets de support arrive à son terme.
+SCPublicAlertExpiry=Votre carnet actif expire dans %s jour(s).
+SCPublicViewTicket=Voir le ticket sur le portail de support
+SCPublicProjects=Projets en cours
+SCPublicOpenActions=Actions ouvertes
+SCPublicReports=Comptes rendus
+
+# Commande d'un carnet par le client (order_carnet.php)
+SCOrderPageTitle=Commander un carnet de support
+SCOrderConfirmTitle=Commander un nouveau carnet
+SCOrderConfirmIntro=Vous êtes sur le point de commander un nouveau carnet de tickets de support pour %s, aux conditions habituelles ci-dessous.
+SCOrderEstimatedAmount=Montant estimé
+SCOrderConfirmQuestion=Êtes-vous sûr de vouloir commander un nouveau carnet aux conditions habituelles ?
+SCOrderConfirmButton=Oui, commander ce carnet
+SCOrderClientNote=Carnet commandé par le client via le portail de support.
+SCOrderDoneTitle=Demande enregistrée
+SCOrderDoneBody=Merci ! Votre commande a bien été enregistrée. Notre équipe la valide et revient vers vous dans les meilleurs délais.
+SCOrderBackToPortal=Retour au portail
+SCOrderDuplicateTitle=Commande déjà en cours
+SCOrderDuplicateBody=Une commande de carnet a déjà été enregistrée récemment pour votre compte. Notre équipe la traite ; inutile de la renouveler.
+SCOrderErrorTitle=Une erreur est survenue
+SCOrderErrorBody=Votre commande n'a pas pu être enregistrée. Merci de réessayer ou de nous contacter :
+SCPublicAccessDenied=Accès refusé
+SCPublicAccessDeniedDesc=Le lien est invalide ou a expiré. Contactez votre interlocuteur pour obtenir un nouveau lien.
+SCPublicPortalDisabled=Portail indisponible
+SCPublicPortalDisabledDesc=Le portail client n'est pas activé pour le moment.
+SCPublicRateLimited=Trop de requêtes
+SCPublicRateLimitedDesc=Veuillez patienter quelques instants avant de réessayer.
+SCPublicCopyLink=Lien client
+SCPublicCopyLinkTooltip=Copier le lien du portail client dans le presse-papier
+SCPublicLinkCopied=Copié !
+SCPublicCopyManual=Copiez ce lien :
+
+# Alertes proactives (S2-3)
+SCAlertEnabled = Activer les alertes proactives
+SCAlertEnabledHelp = Envoie un email au commercial quand un carnet atteint le seuil bas ou expire bientôt
+SCAlertInterval = Intervalle entre alertes (jours)
+SCAlertIntervalHelp = Nombre de jours minimum entre deux alertes pour le même client
+SCAlertSubject = [%s] Alerte carnet support : %s
+SCAlertGreeting = Bonjour %s,
+SCAlertIntro = Un ou plusieurs carnets de support du client %s nécessitent votre attention :
+SCAlertRemaining = Crédits restants
+SCAlertExpiry = Date d'expiration
+SCAlertLowBody = Crédits bas (seuil atteint)
+SCAlertExpiryBody = Expiration proche
+
+# Alertes cron récapitulatives (v1.12)
+SCCronCheckAlerts=Vérification des alertes carnets
+SCAlertEmail=Email pour les alertes
+SCAlertEmailHelp=Adresse email destinataire des alertes automatiques (vide = email par défaut Dolibarr)
+SCAlertThreshold=Seuil d'alerte (%)
+SCAlertThresholdHelp=Pourcentage de crédits restants en-dessous duquel une alerte est envoyée
+SCAlertDays=Jours avant expiration
+SCAlertDaysHelp=Nombre de jours avant expiration pour envoyer une alerte
+SCCronAlertSubject=[inno³] Alertes carnets de support
+SCAlertLowCredits=Crédits bas
+SCAlertExpiring=Expiration proche
+SCAlertNone=Aucune alerte à signaler
+SCAlertSent=Alertes envoyées : %s carnet(s) en alerte
+SCAlertClient=Client
+SCAlertRef=Référence
+SCCronAlertRemaining=Crédits restants
+SCAlertExpDate=Date d'expiration
+SCAlertType=Type d'alerte
+
+# Rapport client (S1.11)
+SCClientReport = Rapport client
+SCClientReportTitle = Rapport support client
+SCTotalPurchased = Total achete
+SCTotalConsumed = Total consomme
+SCTotalRemaining = Total restant
+SCAvgResolution = Temps moyen de resolution
+SCConsumptionHistory = Historique des consommations
+SCNoConsumption = Aucune consommation enregistree
+SCReportDate = Date du rapport
+SCReportGenerated = Rapport genere le
+SCGeneratePdf = Generer PDF
+SCSelectClient = Selectionner un client
+SCSelectClientPlaceholder = Choisir un client...
+SCShowReport = Afficher le rapport
+SCPdfSummary = Synthese
+SCPdfActiveRemaining = Restant actifs
+SCPdfGlobalUsage = Taux d'utilisation global
+SCPdfCarnetsTitle = Carnets de support
+SCPdfPctUsed = % utilise
+SCPdfConsumptionChart = Consommation mensuelle (12 derniers mois)
+SCPdf12Months = 12 derniers mois
+SCPdfQualifiedBy = Qualifie par
+SCPdfTotal = Total
+SCPdfFooterSummary = Bilan global
+
+# Renouvellement et facturation (v1.13)
+SCCarnetExhausted=Ce carnet est épuisé. Souhaitez-vous créer une facture ou renouveler le carnet ?
+SCCreateInvoice=Créer une facture
+SCRenewCarnet=Renouveler le carnet
+SCRenewFrom=Renouvelé depuis %s
+SCLinkedInvoice=Facture liée
+SCNoLinkedInvoice=Aucune facture liée
+SCRenewSuccess=Carnet renouvelé avec succès
+SCRenewError=Erreur lors du renouvellement
+
+# Facturation automatique (v1.15)
+SCInvoiceFromCarnet=Facture créée depuis le carnet %s
+SCInvoiceLineDesc=Carnet de support - %s tickets
+SCInvoiceCreatedSuccess=Facture brouillon créée avec succès
+SCInvoiceConfigTitle=Facturation des carnets
+SCInvoiceProductId=Produit/service pour la facturation
+SCInvoiceProductIdHelp=ID du produit ou service Dolibarr à utiliser dans la ligne de facture (0 = ligne libre)
+SCInvoiceProductIdNote=0 = ligne libre sans produit associé
+SCTicketPrice=Prix unitaire par ticket
+SCTicketPriceHelp=Prix HT par ticket utilisé dans la ligne de facture
+SCTicketPriceNote=Défaut : 0 €
+
+# Admin (v1.19)
+SupportCreditsSetup=Configuration SupportCredits
+SupportCreditsDashboard=Tableau de bord
+SCConfirmAutofix=Corriger automatiquement ?
+SCAutofix=Corriger
